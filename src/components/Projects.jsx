@@ -3,6 +3,12 @@ import { Github } from 'lucide-react';
 
 const projects = [
     {
+        title: 'AutoFlow.AI',
+        description: 'Local-first email triage and self-healing Playwright RPA powered by Ollama (Phi-4-mini), Streamlit, and the Gmail API, with confidence-gated automation and SQLite/CSV audit analytics.',
+        tags: ['Python', 'Ollama', 'Playwright', 'Streamlit', 'Gmail API', 'RPA'],
+        github: 'https://github.com/Abinand-Shaji/AutoFlow-AI',
+    },
+    {
         title: 'Luminar Technolab Chatbot',
         description: 'A sophisticated chatbot built with Rasa and Flask, featuring NLU and dynamic response generation for complex user queries.',
         tags: ['Python', 'Rasa', 'Flask', 'NLU'],
